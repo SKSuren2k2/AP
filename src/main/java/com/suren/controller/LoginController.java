@@ -44,6 +44,7 @@ public class LoginController extends HttpServlet {
             session.setAttribute("currentUser", user);
 
             // Redirect based on role
+            //User role in this system (Adn]min, user)
             if ("Admin".equals(user.getRole())) {
                 response.sendRedirect(request.getContextPath() + "/pages/admin.jsp");
             } else {
